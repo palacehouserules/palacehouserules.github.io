@@ -10,16 +10,22 @@ ads, All bots, All decks and felts) at £3 / $3 / €3 each · **Contact:** [{{ 
 
 ## In one paragraph
 
-Palace: House Rules is the shedding card game backpackers learn in hostels, also known as Shed or Karma: get rid of all your
-cards and don't be the last one holding them. Play offline against nine bot characters who react to every card, or
+Palace: House Rules is the shedding card game backpackers learn in hostels, also known as Shed or Karma: get rid of all your cards and don't be the last one holding them. Play offline against nine bot characters who react to every card, or
 online with up to five friends using a 5-letter room code, with no accounts. Every group plays it differently, so
 Palace lets you set your own house rules: what each card does, Jokers, one deck or two. When you want to get better,
 Palace Academy teaches real strategy, and passing its exam unlocks Master Bot, the strongest opponent in the game.
 
 ## The story
 
-Palace is made by one person in the UK. Every table argues about the rules, so Palace is the version where your
-table's rules win. _(To check before publishing: add the true story of how you came to the game.)_
+I can't remember where I first learned Palace. What I do remember is playing it in a lot of different countries,
+mostly while travelling, with friends, family and people I'd only just met. And at almost every table, someone would
+stop the game to explain that's not how they play it. Everyone has their own house rules.
+
+When my friends and I wanted to play and had no cards, I went looking for an app. The ones I found were crowded with
+features nobody needed, buggy, or played by rules I didn't agree with. So I made my own.
+
+Palace lets you play by your table's rules, whatever they are. It also comes with the rules I play by, JoJo's House
+Rules. I think they're the most fun way to play, and they reward thinking ahead rather than just luck.
 
 ## Features
 
