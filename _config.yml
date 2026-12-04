@@ -5,3 +5,5 @@ description: "Palace: House Rules, the classic card game with your rules. Also k
 theme: jekyll-theme-minimal
 # The one place to set the support address; every page uses it.
 support_email: "joseph@orellisgames.com"
+# Jekyll skips dot-folders: .well-known holds the iOS universal links file (join links, design/MULTIPLAYER_V2.md stage 2).
+include: [".well-known"]

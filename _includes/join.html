@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a Palace room</title>
+<meta name="description" content="Join your friends' room in Palace: House Rules.">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #22914F; color: #fff; font-family: "Fredoka", -apple-system, "Helvetica Neue", Arial, sans-serif; text-align: center; }
+  main { max-width: 420px; padding: 32px 24px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p { font-size: 18px; line-height: 1.4; margin: 8px 0; }
+  .code { font-size: 56px; font-weight: 700; letter-spacing: 8px; margin: 16px 0 8px; }
+  .button { display: block; margin: 16px auto 0; padding: 16px 24px; border-radius: 999px; background: #fff; color: #111; font-weight: 700; font-size: 18px; text-decoration: none; }
+  .quiet { background: transparent; color: #fff; border: 2px solid #fff; }
+  .small { font-size: 15px; opacity: 0.85; }
+  a { color: #fff; }
+</style>
+</head>
+<body>
+<main id="join" hidden>
+  <h1>Join my Palace room</h1>
+  <p>Room code</p>
+  <div class="code" id="code"></div>
+  <a class="button" id="open" href="#">Open in Palace</a>
+  <a class="button quiet" href="https://apps.apple.com/app/id6833308789">Get Palace on the App Store</a>
+  <p class="small">Already have the app? Open it, tap <b>Multiplayer</b>, and type the code above.</p>
+</main>
+<main id="missing" hidden>
+  <h1>Page not found</h1>
+  <p><a href="/">Palace: House Rules</a></p>
+</main>
+<script>
+  // /join/ABCDE (GitHub Pages serves this page for any path it doesn't have), or /join/?code=ABCDE.
+  var alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  var match = location.pathname.match(/^\/join\/([^\/?#]+)/);
+  var raw = match ? decodeURIComponent(match[1]) : new URLSearchParams(location.search).get('code') || '';
+  var code = raw.toUpperCase().replace(/[\s-]/g, '');
+  var ok = code.length === 5 && code.split('').every(function (c) { return alphabet.indexOf(c) >= 0; });
+  if (ok || location.pathname.indexOf('/join') === 0) {
+    document.getElementById('join').hidden = false;
+    if (ok) {
+      document.getElementById('code').textContent = code;
+      document.getElementById('open').href = 'palace://join/' + code;
+    } else {
+      document.getElementById('code').textContent = '';
+      document.getElementById('open').href = 'palace://online';
+    }
+  } else {
+    document.getElementById('missing').hidden = false;
+  }
+</script>
+</body>
+</html>
